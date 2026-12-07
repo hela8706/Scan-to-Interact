@@ -4,13 +4,13 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="lebFUoYBt-mffvk8GFrM-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="平台方" vertex="1">
+        <mxCell id="lebFUoYBt-mffvk8GFrM-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="活动方" vertex="1">
           <mxGeometry height="60" width="120" x="140" y="170" as="geometry" />
         </mxCell>
-        <mxCell id="lebFUoYBt-mffvk8GFrM-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="合作方" vertex="1">
+        <mxCell id="lebFUoYBt-mffvk8GFrM-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="平台" vertex="1">
           <mxGeometry height="60" width="120" x="340" y="170" as="geometry" />
         </mxCell>
-        <mxCell id="lebFUoYBt-mffvk8GFrM-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="参会人员" vertex="1">
+        <mxCell id="lebFUoYBt-mffvk8GFrM-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="用户" vertex="1">
           <mxGeometry height="60" width="120" x="540" y="170" as="geometry" />
         </mxCell>
       </root>
