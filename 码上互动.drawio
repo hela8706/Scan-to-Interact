@@ -22,6 +22,9 @@
         <mxCell id="lebFUoYBt-mffvk8GFrM-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="会后" vertex="1">
           <mxGeometry height="30" width="120" x="520" y="270" as="geometry" />
         </mxCell>
+        <mxCell id="lebFUoYBt-mffvk8GFrM-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#FFFFFF;" value="报名端设置" vertex="1">
+          <mxGeometry height="30" width="120" x="240" y="330" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
