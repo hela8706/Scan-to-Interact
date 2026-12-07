@@ -1,23 +1,26 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="AWF7-NI7z7SIEj_0eL-v">
-    <mxGraphModel dx="1622" dy="821" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="884" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="lebFUoYBt-mffvk8GFrM-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="活动方" vertex="1">
-          <mxGeometry height="60" width="120" x="310" y="170" as="geometry" />
+          <mxGeometry height="60" width="120" x="380" y="170" as="geometry" />
         </mxCell>
         <mxCell id="lebFUoYBt-mffvk8GFrM-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="平台" vertex="1">
           <mxGeometry height="60" width="120" x="90" y="170" as="geometry" />
         </mxCell>
         <mxCell id="lebFUoYBt-mffvk8GFrM-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="用户" vertex="1">
-          <mxGeometry height="60" width="120" x="540" y="170" as="geometry" />
+          <mxGeometry height="60" width="120" x="690" y="170" as="geometry" />
         </mxCell>
         <mxCell id="lebFUoYBt-mffvk8GFrM-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="前置准备" vertex="1">
           <mxGeometry height="30" width="120" x="240" y="270" as="geometry" />
         </mxCell>
         <mxCell id="lebFUoYBt-mffvk8GFrM-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="会前" vertex="1">
           <mxGeometry height="30" width="120" x="380" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="lebFUoYBt-mffvk8GFrM-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="会后" vertex="1">
+          <mxGeometry height="30" width="120" x="520" y="270" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
